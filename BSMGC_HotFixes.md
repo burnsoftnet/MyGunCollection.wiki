@@ -44,3 +44,5 @@ Any errors that occur should be written to mgchf_err.log
 <td></td>
 </tr>
 </table>
+
+**NOTE**: Versions prior to version 6 wrote the log files in the Program Files Directory.  From 6 on, it was written to the c:\users\<user name>\AppData\Roaming\BurnSoft\MGC path.  If you can't find the path, check the registry for the app, the AppDataPath Key.
