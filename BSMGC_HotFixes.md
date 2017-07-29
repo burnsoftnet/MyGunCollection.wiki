@@ -28,8 +28,8 @@ Any errors that occur should be written to mgchf_err.log
 <td>Show the errors on the console</td>
 </tr>
 <tr>
-<td></td>
-<td></td>
+<td>/hotfix=<number></td>
+<td>Apply Specific hot fix, by number.</td>
 </tr>
 <tr>
 <td></td>
