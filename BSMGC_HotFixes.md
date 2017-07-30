@@ -32,8 +32,8 @@ Any errors that occur should be written to mgchf_err.log
 <td>Apply Specific hot fix, by number.</td>
 </tr>
 <tr>
-<td></td>
-<td></td>
+<td>/picthumb=[ID]</td>
+<td>Convert the selected picture ID to have a thumbnail or recreate a thumbnail</td>
 </tr>
 <tr>
 <td></td>
