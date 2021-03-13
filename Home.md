@@ -10,6 +10,7 @@
 ## My Gun Collection
 - [My Gun Collection FAQs](https://github.com/burnsoftnet/MyGunCollection/wiki/My-Gun-Collection-FAQs)
 - [Custom Reports Using T SQL to view data](https://github.com/burnsoftnet/MyGunCollection/wiki/Custom-Reports---Using-T-SQL-to-view-data)
+- [Stolen Firearm Custom Report](https://github.com/burnsoftnet/MyGunCollection/wiki/Stolen-Firearm-Custom-Report)
 
 ## Hot Fix Application
 
