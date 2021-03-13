@@ -14,4 +14,4 @@
 
 ## Hot Fix Application
 
- - [ EditNew Page](https://github.com/burnsoftnet/MyGunCollection/wiki/BSMGC_HotFixes)
+ - [BSMGC_HotFixes](https://github.com/burnsoftnet/MyGunCollection/wiki/BSMGC_HotFixes)
