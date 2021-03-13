@@ -1,3 +1,12 @@
-Welcome to the MyGunCollection wiki!
+# Welcome to the MyGunCollection wiki!
 
-Support Documents for things that are not shown in public
+## Videos
+
+- [About The My Gun Collection Application](https://www.youtube.com/embed/0zEmtlcdnPg)
+- [Adding Pictures to a firearm](https://www.youtube.com/embed/V1P_P1aqfLk)
+- [Editing Details of a firearm](https://www.youtube.com/embed/IMJG5rXTcqE)
+- [Quickly Add Firearm to the Collection](https://www.youtube.com/embed/XkzE-YTiwE8)
+
+## Hot Fix Application
+
+ - [ EditNew Page](https://github.com/burnsoftnet/MyGunCollection/wiki/BSMGC_HotFixes)
