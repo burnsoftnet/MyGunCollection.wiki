@@ -9,7 +9,7 @@
 
 ## My Gun Collection
 - [My Gun Collection FAQs](https://github.com/burnsoftnet/MyGunCollection/wiki/My-Gun-Collection-FAQs)
-- [ EditNew Page](https://github.com/burnsoftnet/MyGunCollection/wiki/Custom-Reports---Using-T-SQL-to-view-data)
+- [Custom Reports Using T SQL to view data](https://github.com/burnsoftnet/MyGunCollection/wiki/Custom-Reports---Using-T-SQL-to-view-data)
 
 ## Hot Fix Application
 
