@@ -15,3 +15,7 @@
 ## Hot Fix Application
 
  - [BSMGC_HotFixes](https://github.com/burnsoftnet/MyGunCollection/wiki/BSMGC_HotFixes)
+
+## Known Issues
+
+- [Out of Memory when Adding a Picture](https://github.com/burnsoftnet/MyGunCollection/wiki/Adding-a-Picture---Out-of-Memory-Errors)
